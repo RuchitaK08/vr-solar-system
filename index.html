@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>VR Solar System</title>
+    <meta name="description" content="VR Solar System in A-Frame">
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene background="color: black">
+      
+      <!-- Sky background -->
+      <a-sky src="planet_textures/nightsky.jpg" rotation="0 -90 0"></a-sky>
+
+      <!-- Sun -->
+      <a-sphere
+        src="sun.jpeg"
+        position="0 1.6 -5"
+        radius="1.5"
+        segments-width="64"
+        segments-height="64"
+        animation="property: rotation; to: 0 360 0; loop: true; dur: 8000; easing: linear">
+      </a-sphere>
+
+      <!-- Mercury -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 6000; easing: linear">
+        <a-sphere src="mercury.jpeg"
+                  position="2 0 0"
+                  radius="0.4"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Venus -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
+        <a-sphere src="venus.jpeg"
+                  position="3 0 0"
+                  radius="0.9"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 6000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Earth -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 15000; easing: linear">
+        <a-sphere src="planet_textures/earth.jpeg"
+                  position="4 0 0"
+                  radius="1"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 5000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Mars -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 20000; easing: linear">
+        <a-sphere src="mars.jpeg"
+                  position="5 0 0"
+                  radius="0.8"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 6000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Jupiter -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 30000; easing: linear">
+        <a-sphere src="jupiter.jpeg"
+                  position="7 0 0"
+                  radius="2"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 9000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Saturn -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 40000; easing: linear">
+        <a-sphere src="saturn.jpeg"
+                  position="9 0 0"
+                  radius="1.8"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Uranus -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 50000; easing: linear">
+        <a-sphere src="uranus.jpeg"
+                  position="11 0 0"
+                  radius="1.5"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 11000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Neptune -->
+      <a-entity position="0 1.6 -5"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 60000; easing: linear">
+        <a-sphere src="neptune.jpeg"
+                  position="13 0 0"
+                  radius="1.4"
+                  segments-width="64"
+                  segments-height="64"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 12000; easing: linear">
+        </a-sphere>
+      </a-entity>
+
+      <!-- Camera -->
+      <a-entity position="0 1.6 0">
+        <a-camera wasd-controls-enabled="true" look-controls="true"></a-camera>
+      </a-entity>
+
+    </a-scene>
+  </body>
+</html>
+
